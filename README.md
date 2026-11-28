@@ -6,10 +6,10 @@ se abre `index.html` y anda.
 ## Estructura
 
 ```
-index.html    contenido y secciones
+index.html    rail de índice, casos de estudio, placas, stack, proceso y contacto
 styles.css    sistema de diseño (tokens en :root)
-app.js        filtros de proyectos, aparición al hacer scroll, año del pie
-assets/       capturas reales del trabajo (Alto Repuestos, Astra Music) y avatar
+app.js        aparición al hacer scroll y año del pie
+assets/       capturas reales del trabajo, en webp
 ```
 
 ## Publicarlo
@@ -30,8 +30,11 @@ Después, en el repo: Settings → Pages → Source: *Deploy from a branch* → 
 
 ## Cambiar contenido
 
-- Un proyecto de la grilla: bloque `<article class="card" data-cat="...">` en `index.html`.
-  `data-cat` acepta `web`, `tienda`, `api`, `desktop`, `juego` (uno o varios, separados por espacio).
-  Si agregás una categoría nueva, sumá su chip en el bloque `.filters`.
-- Un destacado: bloque `<article class="feature">`; con `feature--flip` la imagen pasa a la derecha.
-- Colores y tipografía: tokens al principio de `styles.css`.
+- Un caso de estudio: bloque `<article class="case">`. Con `case--flip` la imagen pasa a la
+  derecha; con `case__media--contain` la captura se muestra entera en vez de recortada.
+- Un proyecto chico: bloque `<article class="plate">` dentro de `.plates` (van de a tres).
+- El índice del rail y los números de sección (01–05) están escritos a mano: si agregás o
+  sacás una sección, actualizá los dos.
+- Colores y tipografía: tokens al principio de `styles.css`. El acento es `--accent`.
+- Las capturas van en webp de 1440 px de ancho; `object-position: top left` muestra la
+  parte de arriba de cada screenshot.

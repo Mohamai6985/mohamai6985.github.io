@@ -4,314 +4,257 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eduardo Fleitas — Full Stack Developer</title>
-<meta name="description" content="Portafolio de Eduardo Fleitas: aplicaciones web, tiendas online, APIs y herramientas de escritorio. NestJS, React, TypeScript, Python y Godot.">
-<meta name="theme-color" content="#08090a">
+<meta name="description" content="Portafolio de Eduardo Fleitas: tiendas online, aplicaciones web y herramientas de escritorio. NestJS, React, TypeScript y Python, en producción.">
+<meta name="theme-color" content="#f6f3ec">
 <meta property="og:title" content="Eduardo Fleitas — Full Stack Developer">
-<meta property="og:description" content="Aplicaciones web, tiendas online, APIs y herramientas de escritorio.">
+<meta property="og:description" content="Tiendas online, aplicaciones web y herramientas de escritorio.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c9f24d'/><text x='16' y='22' font-family='monospace' font-size='15' font-weight='bold' text-anchor='middle' fill='%230b0e05'>EF</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2315140f'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' text-anchor='middle' fill='%23f6f3ec'>EF</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#trabajos">Saltar al contenido</a>
+<a class="skip" href="#trabajo">Saltar al contenido</a>
 
-<header class="nav">
-  <div class="wrap nav__in">
-    <a class="nav__brand" href="#top">
-      <img src="assets/avatar.png" alt="" width="28" height="28" class="nav__avatar">
-      <span>eduardo fleitas</span>
-    </a>
-    <nav class="nav__links" aria-label="Secciones">
-      <a href="#destacados">Destacados</a>
-      <a href="#trabajos">Proyectos</a>
-      <a href="#stack">Stack</a>
-      <a href="#contacto">Contacto</a>
+<div class="shell">
+
+  <aside class="rail">
+    <div class="rail__top">
+      <a class="rail__mark" href="#top" aria-label="Inicio">EF</a>
+      <p class="rail__name">Eduardo<br>Fleitas</p>
+      <p class="rail__role">Full Stack Developer<br>Asunción, Paraguay</p>
+    </div>
+
+    <nav class="rail__nav" aria-label="Secciones">
+      <a href="#trabajo"><span>01</span>Trabajo</a>
+      <a href="#proyectos"><span>02</span>Proyectos</a>
+      <a href="#stack"><span>03</span>Stack</a>
+      <a href="#proceso"><span>04</span>Proceso</a>
+      <a href="#contacto"><span>05</span>Contacto</a>
     </nav>
-    <a class="btn btn--ghost btn--sm" href="https://wa.me/595972373628" target="_blank" rel="noopener">Hablemos</a>
-  </div>
-</header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero__glow" aria-hidden="true"></div>
-    <div class="wrap hero__in">
-      <p class="eyebrow">Full Stack Developer · Paraguay</p>
-      <h1 class="hero__title">Software que resuelve<br><em>problemas reales.</em></h1>
-      <p class="hero__lead">
-        Desarrollo aplicaciones web, tiendas online y herramientas de escritorio.
-        Trabajo con negocios reales y construyo productos propios: del backend a la interfaz,
-        del servidor a la barra de tareas.
+    <div class="rail__foot">
+      <p class="rail__avail"><i class="dot" aria-hidden="true"></i>Disponible para proyectos</p>
+      <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
+      <a href="https://wa.me/595972373628" target="_blank" rel="noopener">+595 972 373 628</a>
+      <p class="rail__social">
+        <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/damflou_/" target="_blank" rel="noopener">Instagram</a>
       </p>
-      <div class="hero__cta">
-        <a class="btn btn--primary" href="#trabajos">Ver proyectos</a>
-        <a class="btn btn--ghost" href="https://wa.me/595972373628" target="_blank" rel="noopener">Escribime por WhatsApp</a>
-      </div>
-      <dl class="stats">
-        <div><dt>Repositorios</dt><dd>14</dd></div>
-        <div><dt>Públicos</dt><dd>11</dd></div>
-        <div><dt>App con releases</dt><dd>1</dd></div>
-        <div><dt>Áreas de trabajo</dt><dd>5</dd></div>
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <section class="hero">
+      <p class="kicker">Portafolio — 2026</p>
+      <h1>Software que resuelve<br><em>problemas reales</em>.</h1>
+      <p class="lead">
+        Diseño y construyo tiendas online, aplicaciones web y herramientas de escritorio
+        para negocios que necesitan vender, ordenar su operación o dejar de depender de una planilla.
+      </p>
+      <dl class="facts">
+        <div><dt>En producción</dt><dd>Dos tiendas con clientes reales</dd></div>
+        <div><dt>Publicado</dt><dd>Astra Music Widget, open source</dd></div>
+        <div><dt>Stack diario</dt><dd>NestJS · React · TypeScript</dd></div>
       </dl>
-    </div>
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>NestJS</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PHP</span><span>Prisma</span><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>Tailwind</span><span>Python</span><span>Godot</span>
-        <span>NestJS</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PHP</span><span>Prisma</span><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>Tailwind</span><span>Python</span><span>Godot</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- DESTACADOS -->
-  <section id="destacados" class="section">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Trabajo seleccionado</p>
-        <h2>Proyectos que muestran cómo trabajo</h2>
-      </div>
+    <section id="trabajo" class="section">
+      <header class="sec">
+        <span class="sec__num">01</span>
+        <h2>Trabajo seleccionado</h2>
+        <p class="sec__note">Cuatro proyectos. Dos corren hoy con clientes que usan el sistema todos los días.</p>
+      </header>
 
-      <article class="feature">
-        <div class="feature__media">
-          <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies con la campaña de Navidad" loading="lazy" width="1440" height="900">
-        </div>
-        <div class="feature__body">
-          <p class="tag">Tienda online · En producción</p>
+      <article class="case">
+        <a class="case__media" href="https://www.estrellitababies.com" target="_blank" rel="noopener">
+          <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies" loading="lazy" width="1440" height="900">
+        </a>
+        <div class="case__body">
+          <p class="case__meta"><b>01</b>Tienda online · En producción</p>
           <h3>Estrellita Babies</h3>
-          <p>
-            Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas:
-            catálogo por categoría, talle y marca, búsqueda, favoritos, carrito y compra como
-            invitado. Checkout con envío por departamento, pago por transferencia con subida del
-            comprobante y seguimiento del pedido; panel propio para cargar prendas, fotos y
-            estados. Corre en Hostinger con NestJS, Prisma y MySQL.
+          <p class="case__text">
+            Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas.
+            Catálogo por categoría, talle y marca, búsqueda, favoritos y compra como invitado.
+            Checkout con envío por departamento, pago por transferencia con comprobante y
+            seguimiento del pedido; panel propio para cargar prendas, fotos y estados.
           </p>
-          <ul class="chips">
-            <li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li>
-          </ul>
-          <div class="feature__links">
-            <a class="link" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
-          </div>
-          <p class="note">Código privado · demo del panel a pedido</p>
+          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li></ul>
+          <p class="case__links">
+            <a class="arrow" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
+            <span class="case__hint">Código privado</span>
+          </p>
         </div>
       </article>
 
-      <article class="feature feature--flip">
-        <div class="feature__media">
-          <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos con el catálogo de repuestos" loading="lazy" width="1440" height="900">
-        </div>
-        <div class="feature__body">
-          <p class="tag">Tienda online · Cliente real</p>
+      <article class="case case--flip">
+        <a class="case__media" href="https://github.com/eduardofleitass/Alto_Repuestos" target="_blank" rel="noopener">
+          <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos" loading="lazy" width="1440" height="900">
+        </a>
+        <div class="case__body">
+          <p class="case__meta"><b>02</b>Tienda online · Cliente real</p>
           <h3>Alto Repuestos</h3>
-          <p>
-            Tienda para un local de repuestos japoneses y coreanos en Capiatá: catálogo con
-            facetas por marca y categoría, ficha con compatibilidad, carrito y checkout con
-            envío por departamento. El stock se descuenta dentro de la transacción, así dos
-            compras simultáneas no venden la misma pieza; el panel del local cambia el estado
-            del pedido y avisa al cliente por WhatsApp.
+          <p class="case__text">
+            Catálogo con facetas por marca y categoría, ficha con compatibilidad, carrito y
+            checkout con envío por departamento. El stock se descuenta dentro de la transacción,
+            así dos compras simultáneas no venden la misma pieza; el panel del local cambia el
+            estado del pedido y avisa al cliente por WhatsApp.
           </p>
-          <ul class="chips">
-            <li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React 19</li>
-          </ul>
-          <p class="note">Repositorio privado · demo en vivo a pedido</p>
+          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React 19</li></ul>
+          <p class="case__links">
+            <span class="case__hint">Repositorio privado · demo a pedido</span>
+          </p>
         </div>
       </article>
 
-      <article class="feature">
-        <div class="feature__media feature__media--contain">
-          <img src="assets/astra.png" alt="Captura del widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
-        </div>
-        <div class="feature__body">
-          <p class="tag">App de escritorio · Open source</p>
+      <article class="case">
+        <a class="case__media case__media--contain" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">
+          <img src="assets/astra.png" alt="Widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
+        </a>
+        <div class="case__body">
+          <p class="case__meta"><b>03</b>App de escritorio · Open source</p>
           <h3>Astra Music Widget</h3>
-          <p>
+          <p class="case__text">
             Widget que vive dentro de la barra de tareas de Windows 10 y 11: carátula, título,
-            progreso clicable y controles de la canción que suena, más el volumen de la app.
-            Se engancha a los controles de sesión multimedia de Windows (SMTC), se empaqueta
-            con PyInstaller y se distribuye con releases en GitHub y manifiesto para winget.
+            progreso clicable y controles de la canción, más el volumen de la app. Se engancha a
+            los controles de sesión multimedia de Windows (SMTC), se empaqueta con PyInstaller y
+            se distribuye con releases y manifiesto para winget.
           </p>
-          <ul class="chips">
-            <li>Python</li><li>Win32</li><li>SMTC</li><li>PyInstaller</li>
-          </ul>
-          <div class="feature__links">
-            <a class="link" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">Ver repositorio</a>
-            <a class="link" href="https://github.com/eduardofleitass/AstraMusicWidget/releases/latest" target="_blank" rel="noopener">Descargar</a>
-          </div>
+          <ul class="tags"><li>Python</li><li>Win32</li><li>SMTC</li><li>PyInstaller</li></ul>
+          <p class="case__links">
+            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">Repositorio</a>
+            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget/releases/latest" target="_blank" rel="noopener">Descargar</a>
+          </p>
         </div>
       </article>
 
-      <article class="feature feature--flip">
-        <div class="feature__media">
-          <img src="assets/portal.webp" alt="Dashboard del Portal de Herramientas con el resumen de procedimientos, errores y documentos" loading="lazy" width="1440" height="900">
-        </div>
-        <div class="feature__body">
-          <p class="tag">Herramienta interna · Open source</p>
+      <article class="case case--flip">
+        <a class="case__media" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">
+          <img src="assets/portal.webp" alt="Dashboard del Portal de Herramientas" loading="lazy" width="1440" height="900">
+        </a>
+        <div class="case__body">
+          <p class="case__meta"><b>04</b>Herramienta interna · Open source</p>
           <h3>Portal de Herramientas</h3>
-          <p>
+          <p class="case__text">
             Un solo lugar para el conocimiento operativo de un equipo de soporte: procedimientos
             paso a paso, catálogo de errores conocidos con sus diagnósticos y registro de quién
-            hizo qué. Backend NestJS modular con autenticación JWT y frontend React, con la
-            opción de empaquetarse como aplicación de escritorio.
+            hizo qué. Backend NestJS con autenticación JWT, permisos por módulo y frontend React,
+            empaquetable como aplicación de escritorio.
           </p>
-          <ul class="chips">
-            <li>NestJS</li><li>JWT</li><li>React</li><li>TypeScript</li>
-          </ul>
-          <div class="feature__links">
-            <a class="link" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
+          <ul class="tags"><li>NestJS</li><li>JWT</li><li>React</li><li>Electron</li></ul>
+          <p class="case__links">
+            <a class="arrow" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">Repositorio</a>
+          </p>
         </div>
       </article>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROYECTOS -->
-  <section id="trabajos" class="section section--alt">
-    <div class="wrap">
-      <div class="section__head section__head--row">
-        <div>
-          <p class="eyebrow">Todo lo demás</p>
-          <h2>Proyectos</h2>
-        </div>
-        <div class="filters" role="group" aria-label="Filtrar proyectos">
-          <button class="chip is-on" data-filter="all" aria-pressed="true">Todos</button>
-          <button class="chip" data-filter="web" aria-pressed="false">Web</button>
-          <button class="chip" data-filter="api" aria-pressed="false">APIs</button>
-        </div>
-      </div>
+    <section id="proyectos" class="section">
+      <header class="sec">
+        <span class="sec__num">02</span>
+        <h2>Otros proyectos</h2>
+        <p class="sec__note">Trabajo más chico o más nuevo: sitios, prototipos y pruebas técnicas.</p>
+      </header>
 
-      <div class="grid" id="grid">
-
-        <article class="card" data-cat="web">
-          <div class="card__media">
-            <img src="assets/a3.webp" alt="Portada del sitio de A3 Technology: infraestructura TI" loading="lazy" width="1440" height="910">
-          </div>
-          <div class="card__body">
-            <h3>A3 Technology E.A.S</h3>
-            <p>Sitio corporativo con API de infraestructura TI en un monorepo: backend NestJS, frontend React 19 y pruebas con Vitest.</p>
-            <ul class="chips"><li>NestJS</li><li>React</li><li>Vite</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/TECHNOLOGY_EAS" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
+      <div class="plates">
+        <article class="plate">
+          <a href="https://github.com/eduardofleitass/TECHNOLOGY_EAS" target="_blank" rel="noopener">
+            <img src="assets/a3.webp" alt="Sitio de A3 Technology E.A.S" loading="lazy" width="1440" height="910">
+          </a>
+          <h3>A3 Technology E.A.S</h3>
+          <p>Sitio corporativo con API de infraestructura TI en un monorepo: NestJS, React 19 y Vitest.</p>
         </article>
 
-        <article class="card" data-cat="web api">
-          <div class="card__media">
-            <img src="assets/chat-productos.webp" alt="Chat de productos: app del comercio en escritorio y app del cliente en el teléfono" loading="lazy" width="1440" height="900">
-          </div>
-          <div class="card__body">
-            <h3>Chat de productos</h3>
-            <p>Chat entre una app cliente y una app comercio con ofertas en tiempo real: el comercio envía una propuesta y el cliente la aprueba o la rechaza.</p>
-            <ul class="chips"><li>React Native</li><li>Firebase</li><li>NestJS</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/CHAT_DE_PRODUCTOS" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
+        <article class="plate">
+          <a href="https://github.com/eduardofleitass/CHAT_DE_PRODUCTOS" target="_blank" rel="noopener">
+            <img src="assets/chat-productos.webp" alt="Chat de productos: app web y app móvil" loading="lazy" width="1440" height="900">
+          </a>
+          <h3>Chat de productos</h3>
+          <p>Chat cliente–comercio con ofertas en tiempo real, en web y móvil. Firebase y NestJS.</p>
         </article>
 
-        <article class="card" data-cat="web">
-          <div class="card__media">
-            <img src="assets/jorgelina.webp" alt="Sección de servicios del sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
-          </div>
-          <div class="card__body">
-            <h3>Jorgelina Beauty Salón</h3>
-            <p>Sitio y panel de gestión para un salón de belleza: backend y frontend separados, con la identidad del local.</p>
-            <ul class="chips"><li>React</li><li>NestJS</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
+        <article class="plate">
+          <a href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">
+            <img src="assets/jorgelina.webp" alt="Sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
+          </a>
+          <h3>Jorgelina Beauty Salón</h3>
+          <p>Sitio y panel de gestión para un salón de belleza, con la identidad del local.</p>
         </article>
+      </div>
+    </section>
 
-      </div>
-      <p class="empty" id="empty" hidden>No hay proyectos en esa categoría.</p>
-    </div>
-  </section>
+    <section id="stack" class="section">
+      <header class="sec">
+        <span class="sec__num">03</span>
+        <h2>Con qué trabajo</h2>
+        <p class="sec__note">Herramientas que uso todos los días, no una lista de logos.</p>
+      </header>
 
-  <!-- STACK -->
-  <section id="stack" class="section">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Con qué trabajo</p>
-        <h2>Stack</h2>
-      </div>
-      <div class="stack">
-        <div class="stack__col">
-          <h3>Frontend</h3>
-          <ul><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>React Native (Expo)</li></ul>
-        </div>
-        <div class="stack__col">
-          <h3>Backend</h3>
-          <ul><li>NestJS</li><li>Node.js</li><li>PHP</li><li>Prisma</li><li>JWT · REST</li></ul>
-        </div>
-        <div class="stack__col">
-          <h3>Datos</h3>
-          <ul><li>MySQL</li><li>MongoDB</li><li>PostgreSQL</li><li>Firebase RTDB</li></ul>
-        </div>
-        <div class="stack__col">
-          <h3>Escritorio y juegos</h3>
-          <ul><li>Python · Win32</li><li>PyInstaller</li><li>Godot 4</li><li>GDScript</li></ul>
-        </div>
-        <div class="stack__col">
-          <h3>Infra y flujo</h3>
-          <ul><li>Docker</li><li>Git · GitHub</li><li>GitHub Actions</li><li>Hostinger · Vercel</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
+      <dl class="stack">
+        <div><dt>Frontend</dt><dd>React 19 · TypeScript · Vite · Tailwind · React Native (Expo)</dd></div>
+        <div><dt>Backend</dt><dd>NestJS · Node.js · PHP · Prisma · JWT y REST</dd></div>
+        <div><dt>Datos</dt><dd>MySQL · PostgreSQL · MongoDB · Firebase Realtime Database</dd></div>
+        <div><dt>Escritorio</dt><dd>Python · Win32 y SMTC · PyInstaller · Electron</dd></div>
+        <div><dt>Infra y flujo</dt><dd>Docker · Git y GitHub · GitHub Actions · Hostinger · Vercel</dd></div>
+      </dl>
+    </section>
 
-  <!-- PROCESO -->
-  <section class="section section--alt">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Cómo trabajo</p>
-        <h2>De la conversación al sistema andando</h2>
-      </div>
+    <section id="proceso" class="section">
+      <header class="sec">
+        <span class="sec__num">04</span>
+        <h2>Cómo trabajo</h2>
+        <p class="sec__note">Cuatro pasos, sin sorpresas en el medio.</p>
+      </header>
+
       <ol class="steps">
         <li>
-          <span class="steps__n">01</span>
+          <span>01</span>
           <h3>Entender el negocio</h3>
-          <p>Qué vende, cómo vende hoy y dónde se le pierde el cliente. Antes de escribir código, el problema tiene que estar claro.</p>
+          <p>Qué vende, cómo vende hoy y dónde se le pierde el cliente. Antes del código, el problema tiene que estar claro.</p>
         </li>
         <li>
-          <span class="steps__n">02</span>
+          <span>02</span>
           <h3>Definir el alcance</h3>
           <p>Qué entra en la primera versión y qué espera. Sin prometer módulos que nadie pidió ni dejar afuera lo que sostiene el negocio.</p>
         </li>
         <li>
-          <span class="steps__n">03</span>
+          <span>03</span>
           <h3>Construir y verificar</h3>
-          <p>Backend, frontend y base de datos juntos, probados en navegador real: carrito, pedido, panel, móvil. Si no se probó, no está listo.</p>
+          <p>Backend, frontend y base juntos, probados en navegador real: carrito, pedido, panel, móvil. Si no se probó, no está listo.</p>
         </li>
         <li>
-          <span class="steps__n">04</span>
+          <span>04</span>
           <h3>Entregar y acompañar</h3>
           <p>Puesta en marcha, dominio, credenciales nuevas y una explicación de cómo se usa. Después, lo que haga falta ajustar.</p>
         </li>
       </ol>
-    </div>
-  </section>
+    </section>
 
-</main>
-
-<footer id="contacto" class="footer">
-  <div class="wrap footer__in">
-    <div>
-      <p class="eyebrow">Contacto</p>
-      <h2 class="footer__title">¿Tenés algo para construir?</h2>
-      <p class="footer__lead">Contame qué necesitás y te digo qué se puede hacer, cuánto lleva y qué alternativas hay.</p>
-      <div class="footer__cta">
-        <a class="btn btn--primary" href="https://wa.me/595972373628" target="_blank" rel="noopener">WhatsApp +595 972 373 628</a>
-        <a class="btn btn--ghost" href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
+    <footer id="contacto" class="contact">
+      <p class="kicker">05 — Contacto</p>
+      <h2>¿Tenés algo<br><em>para construir</em>?</h2>
+      <p class="contact__lead">
+        Contame qué necesitás y te digo qué se puede hacer, cuánto lleva y qué alternativas hay.
+        Sin compromiso y sin vueltas.
+      </p>
+      <p class="contact__links">
+        <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
+        <a href="https://wa.me/595972373628" target="_blank" rel="noopener">+595 972 373 628</a>
+      </p>
+      <div class="contact__foot">
+        <span>© <span id="year">2026</span> Eduardo Fleitas · Asunción, Paraguay</span>
+        <span class="contact__social">
+          <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.instagram.com/damflou_/" target="_blank" rel="noopener">Instagram</a>
+        </span>
       </div>
-    </div>
-    <ul class="footer__links">
-      <li><a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.instagram.com/damflou_/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://wa.me/595972373628" target="_blank" rel="noopener">WhatsApp</a></li>
-    </ul>
-  </div>
-  <div class="wrap footer__bottom">
-    <span>© <span id="year">2026</span> Eduardo Fleitas · Asunción, Paraguay</span>
-    <span>Hecho a mano, sin frameworks de página.</span>
-  </div>
-</footer>
+    </footer>
+
+  </main>
+</div>
 
 <script src="app.js" defer></script>
 </body>
