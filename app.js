@@ -3,7 +3,7 @@ document.documentElement.classList.add('js');
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
-const targets = document.querySelectorAll('.case, .plate, .steps li');
+const targets = document.querySelectorAll('.case, .plate, .steps li, .services li');
 targets.forEach((el) => el.classList.add('reveal'));
 
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
