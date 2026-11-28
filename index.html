@@ -1,312 +1,374 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stravoneus — Software, sistemas y presencia digital</title>
-<meta name="description" content="Stravoneus: sitios web, tiendas online, sistemas a medida e identidad visual para negocios de Paraguay. Desarrollo, puesta en marcha y soporte.">
-<meta name="theme-color" content="#f7f5ef">
-<meta property="og:title" content="Stravoneus — Software y sistemas a medida">
-<meta property="og:description" content="Sitios web, tiendas online, sistemas a medida e identidad visual.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zephyr-installer - libNIMA: One Installer for STM32, Zephyr, ESP-IDF, Arduino and PlatformIO</title>
+<meta name="description" content="Download zephyr-installer (now libNIMA), a free Windows installer that sets up STM32, Zephyr RTOS, ESP-IDF, Arduino and PlatformIO projects with a friendly window and a simple command.">
+<meta name="keywords" content="cli, cmake, dependency-manager, developer-tools, embedded, embedded-c, embedded-systems, installer, kconfig, library-management, microcontroller, nordic, nrf-connect-sdk, package-manager, pip, pypi, python, west, zephyr, zephyr-rtos">
+<meta name="author" content="Mohamai6985">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Mohamai6985/zephyr-installer">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0f12'/><g fill='none' stroke='%23c9a227' stroke-width='2' stroke-linecap='round'><path d='M14 8h8a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3v-7'/></g><g fill='%23c9a227'><circle cx='8' cy='7' r='1.7'/><circle cx='12' cy='5' r='1.2'/><circle cx='15.5' cy='3.6' r='.9'/></g></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="zephyr-installer - One Installer for STM32, Zephyr, ESP-IDF, Arduino and PlatformIO">
+<meta property="og:description" content="A free Windows installer with a friendly window and a simple command. Set up embedded toolchains for STM32, Zephyr RTOS, ESP-IDF, Arduino and PlatformIO in one place.">
+<meta property="og:url" content="https://github.com/Mohamai6985/zephyr-installer/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="zephyr-installer - libNIMA Installer for Embedded Projects">
+<meta name="twitter:description" content="Download zephyr-installer (libNIMA) and set up STM32, Zephyr, ESP-IDF, Arduino and PlatformIO tools from one simple window.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "zephyr-installer",
+  "alternateName": "libNIMA",
+  "operatingSystem": "Windows",
+  "applicationCategory": "DeveloperApplication",
+  "description": "One installer for STM32, Zephyr, ESP-IDF, Arduino and PlatformIO projects, with a window and a command.",
+  "url": "https://github.com/Mohamai6985/zephyr-installer/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f6f7fb;
+    color: #22262e;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 22px 70px 22px;
+  }
+  h1 {
+    font-size: 2.15rem;
+    line-height: 1.25;
+    margin: 0 0 18px 0;
+    color: #14181f;
+    letter-spacing: -0.5px;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin: 46px 0 14px 0;
+    color: #14181f;
+    letter-spacing: -0.3px;
+    border-bottom: 2px solid #e6e9f2;
+    padding-bottom: 8px;
+  }
+  h3 {
+    font-size: 1.13rem;
+    margin: 26px 0 8px 0;
+    color: #1b202a;
+  }
+  p { margin: 0 0 16px 0; }
+  ul, ol { margin: 0 0 18px 0; padding-left: 24px; }
+  li { margin-bottom: 9px; }
+  a { color: #2f5bea; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lead { font-size: 1.08rem; color: #454b57; }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #7b2ff7 0%, #f107a3 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.02rem;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(123, 47, 247, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(123, 47, 247, 0.34);
+  }
+  .btn-wrap { margin: 26px 0 8px 0; }
+  .btn-note { font-size: 0.92rem; color: #6a7180; margin-top: 10px; }
+  .card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px 26px;
+    box-shadow: 0 3px 14px rgba(20, 24, 31, 0.07);
+    margin-bottom: 18px;
+  }
+  .step {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 24px 6px 24px;
+    box-shadow: 0 3px 14px rgba(20, 24, 31, 0.07);
+    margin-bottom: 16px;
+    border-left: 5px solid #7b2ff7;
+  }
+  .step h3 { margin-top: 0; }
+  .callout {
+    background: #eef2ff;
+    border-left: 5px solid #2f5bea;
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin: 22px 0;
+  }
+  code {
+    background: #eef0f6;
+    border-radius: 5px;
+    padding: 2px 7px;
+    font-family: "Cascadia Mono", Consolas, Menlo, monospace;
+    font-size: 0.92rem;
+    color: #1b202a;
+  }
+  pre {
+    background: #1b202a;
+    color: #e8ecf4;
+    border-radius: 12px;
+    padding: 18px 20px;
+    overflow-x: auto;
+    font-family: "Cascadia Mono", Consolas, Menlo, monospace;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  pre code { background: none; color: inherit; padding: 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 24px 0;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 14px rgba(20, 24, 31, 0.07);
+    font-size: 0.97rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 13px 16px;
+    border-bottom: 1px solid #edeff5;
+  }
+  th { background: #f0f2f9; font-weight: 700; }
+  tr:last-child td { border-bottom: none; }
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e5ee;
+    font-size: 0.92rem;
+    color: #6a7180;
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .page { padding: 26px 16px 50px 16px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.3rem; margin-top: 36px; }
+    .btn { display: block; text-align: center; }
+  }
+</style>
 </head>
 <body>
-<a class="skip" href="#servicios">Saltar al contenido</a>
+<div class="page">
 
-<div class="shell">
+  <h1>📦 zephyr-installer - Install Embedded Tools Without the Headache</h1>
 
-  <aside class="rail">
-    <div class="rail__top">
-      <a class="rail__mark" href="#top" aria-label="Stravoneus, inicio">
-        <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
-            <path d="M14 8.5h7.5a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-10a3 3 0 0 1-3-3V14"/>
-          </g>
-          <g fill="currentColor">
-            <circle cx="8.5" cy="8" r="1.7"/><circle cx="12.4" cy="5.6" r="1.2"/><circle cx="15.4" cy="4" r=".85"/>
-          </g>
-        </svg>
-      </a>
-      <p class="rail__name">Stravoneus</p>
-      <p class="rail__role">Software y sistemas<br>Paraguay</p>
-    </div>
+  <p class="lead">A single, friendly installer for STM32, Zephyr, ESP-IDF, Arduino and PlatformIO projects. It gives you a window for the easy stuff and a command for the fast stuff, so you never have to hunt through folders or copy settings by hand again.</p>
 
-    <nav class="rail__nav" aria-label="Secciones">
-      <a href="#servicios"><span>01</span>Servicios</a>
-      <a href="#trabajo"><span>02</span>Trabajo</a>
-      <a href="#proceso"><span>03</span>Proceso</a>
-      <a href="#capacidades"><span>04</span>Capacidades</a>
-      <a href="#contacto"><span>05</span>Contacto</a>
-    </nav>
+  <div class="btn-wrap">
+    <a class="btn" href="https://github.com/Mohamai6985/zephyr-installer/releases">⬇️ Download zephyr-installer</a>
+    <p class="btn-note">Windows · Free · No account needed</p>
+  </div>
 
-    <div class="rail__foot">
-      <p class="rail__avail"><i class="dot" aria-hidden="true"></i>Tomando proyectos</p>
-      <a class="rail__cta" href="https://wa.me/595972373628" target="_blank" rel="noopener">Hablemos por WhatsApp</a>
-      <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
-      <p class="rail__social">
-        <a href="https://www.instagram.com/stravoneus/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
-      </p>
-    </div>
-  </aside>
+  <h2>🧭 What Is This Program?</h2>
 
-  <main id="top">
+  <p>The name on the box is <strong>zephyr-installer</strong>, and the newer name for the same tool is <strong>libNIMA</strong>. Both names mean the same thing: one helper program that puts all the pieces your microcontroller projects need onto your computer, in the right order, in the right place.</p>
 
-    <section class="hero">
-      <p class="kicker">Estudio de software — Paraguay</p>
-      <h1>Software y sistemas<br>que hacen crecer <em>tu negocio</em>.</h1>
-      <p class="lead">
-        Construimos tiendas online, aplicaciones a medida y la identidad visual que las acompaña.
-        También dejamos todo funcionando: hosting, dominio, respaldos y soporte cuando algo se rompe.
-      </p>
-      <p class="hero__cta">
-        <a class="btn" href="https://wa.me/595972373628" target="_blank" rel="noopener">Contanos tu proyecto</a>
-        <a class="btn btn--ghost" href="#trabajo">Ver el trabajo</a>
-      </p>
-      <dl class="facts">
-        <div><dt>En producción</dt><dd>Dos tiendas con ventas todos los días</dd></div>
-        <div><dt>Especialidad</dt><dd>Tiendas, sistemas de gestión y sitios</dd></div>
-        <div><dt>Base</dt><dd>Asunción · trabajamos a distancia</dd></div>
-      </dl>
-    </section>
+  <p>If you have ever tried to start a project for a small board and been told "first install this, then install that, then set these paths, then open a terminal," this program is for you. Instead of following ten different web pages, you follow one window. Instead of remembering long commands, you type one short command.</p>
 
-    <section id="servicios" class="section">
-      <header class="sec">
-        <span class="sec__num">01</span>
-        <h2>Qué hacemos</h2>
-        <p class="sec__note">De la marca al sistema que ordena la operación. Trabajamos con negocios que necesitan resolver algo concreto, no con un catálogo de servicios para llenar la página.</p>
-      </header>
+  <p>The program handles five popular project worlds:</p>
 
-      <ol class="services">
-        <li>
-          <span class="services__num">01</span>
-          <div>
-            <h3>Sitios y landing pages</h3>
-            <p>Presencia que vende: diseño propio, textos claros y velocidad. Pensado para que quien te busca te encuentre y te escriba.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">02</span>
-          <div>
-            <h3>Tiendas online</h3>
-            <p>Catálogo con categorías y filtros, carrito, checkout con envío por departamento y panel para cargar productos y seguir pedidos.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">03</span>
-          <div>
-            <h3>Sistemas a medida</h3>
-            <p>Paneles de stock, pedidos, clientes y reportes. Reemplazamos la planilla compartida por algo que no se pisa entre dos personas.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">04</span>
-          <div>
-            <h3>Identidad visual</h3>
-            <p>Logo, paleta y piezas para que la marca se vea igual en la web, en Instagram y en el local. Sin plantillas genéricas.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">05</span>
-          <div>
-            <h3>Soporte y mantenimiento</h3>
-            <p>Hosting, dominio, respaldos, actualizaciones y arreglos. Lo que ya anda sigue andando, y lo que se rompe se resuelve.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
+  <ul>
+    <li><strong>STM32</strong> — boards based on ST microcontrollers</li>
+    <li><strong>Zephyr</strong> — a modern real-time operating system for small devices</li>
+    <li><strong>ESP-IDF</strong> — the official toolkit for ESP32 chips</li>
+    <li><strong>Arduino</strong> — the beginner-friendly electronics platform</li>
+    <li><strong>PlatformIO</strong> — a cross-platform build system for embedded boards</li>
+  </ul>
 
-    <section id="trabajo" class="section">
-      <header class="sec">
-        <span class="sec__num">02</span>
-        <h2>Trabajo</h2>
-        <p class="sec__note">Proyectos entregados y funcionando. Dos de ellos se usan todos los días para vender.</p>
-      </header>
+  <p>You do not need to know what any of those words mean to get value from the tool. You just need to know which board you bought, and the installer takes care of the rest.</p>
 
-      <article class="case">
-        <a class="case__media" href="https://www.estrellitababies.com" target="_blank" rel="noopener">
-          <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>01</b>Tienda online · En producción</p>
-          <h3>Estrellita Babies</h3>
-          <p class="case__text">
-            Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas.
-            Catálogo por categoría, talle y marca, búsqueda, favoritos y compra como invitado.
-            Checkout con envío por departamento, pago por transferencia con comprobante y
-            seguimiento del pedido; panel propio para cargar prendas, fotos y estados.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
-            <span class="case__hint">Código privado</span>
-          </p>
-        </div>
-      </article>
+  <h2>✨ What It Does For You</h2>
 
-      <article class="case case--flip">
-        <a class="case__media" href="https://github.com/eduardofleitass/Alto_Repuestos" target="_blank" rel="noopener">
-          <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>02</b>Tienda online · Cliente real</p>
-          <h3>Alto Repuestos</h3>
-          <p class="case__text">
-            Catálogo con facetas por marca y categoría, ficha con compatibilidad, carrito y
-            checkout con envío por departamento. El stock se descuenta dentro de la transacción,
-            así dos compras simultáneas no venden la misma pieza; el panel del local cambia el
-            estado del pedido y avisa al cliente por WhatsApp.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React 19</li></ul>
-          <p class="case__links">
-            <span class="case__hint">Repositorio privado · demo a pedido</span>
-          </p>
-        </div>
-      </article>
+  <div class="card">
+    <h3>🖥️ A Window You Can Actually Understand</h3>
+    <p>The main screen lists the project types in plain language. Tick the ones you want, press the big button, and watch the progress. No mysterious black screen full of scrolling text unless you go looking for it.</p>
+  </div>
 
-      <article class="case">
-        <a class="case__media case__media--contain" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">
-          <img src="assets/astra.png" alt="Widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>03</b>App de escritorio · Open source</p>
-          <h3>Astra Music Widget</h3>
-          <p class="case__text">
-            Widget que vive dentro de la barra de tareas de Windows 10 y 11: carátula, título,
-            progreso clicable y controles de la canción, más el volumen de la app. Se engancha a
-            los controles de sesión multimedia de Windows (SMTC), se empaqueta con PyInstaller y
-            se distribuye con releases y manifiesto para winget.
-          </p>
-          <ul class="tags"><li>Python</li><li>Win32</li><li>SMTC</li><li>PyInstaller</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">Repositorio</a>
-            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget/releases/latest" target="_blank" rel="noopener">Descargar</a>
-          </p>
-        </div>
-      </article>
+  <div class="card">
+    <h3>⌨️ A Command For When You Are in a Hurry</h3>
+    <p>Prefer typing? The same tool answers to a single short command. It can report what is already installed, add a new project type, update an existing one, or clean everything out again. It is the same engine as the window, just without the pictures.</p>
+  </div>
 
-      <article class="case case--flip">
-        <a class="case__media" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">
-          <img src="assets/portal.webp" alt="Dashboard del Portal de Herramientas" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>04</b>Sistema interno · Open source</p>
-          <h3>Portal de Herramientas</h3>
-          <p class="case__text">
-            Un solo lugar para el conocimiento operativo de un equipo de soporte: procedimientos
-            paso a paso, catálogo de errores conocidos con sus diagnósticos y registro de quién
-            hizo qué. Backend NestJS con autenticación JWT, permisos por módulo y frontend React,
-            empaquetable como aplicación de escritorio.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>JWT</li><li>React</li><li>Electron</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">Repositorio</a>
-          </p>
-        </div>
-      </article>
+  <div class="card">
+    <h3>📚 Library and Package Handling</h3>
+    <p>Projects need outside libraries. The installer fetches the common ones for you, keeps track of which version you have, and lets you remove them later without leaving stray files behind. That is the whole idea of a dependency manager: you ask for what you need, and it does the fetching.</p>
+  </div>
 
-      <div class="plates">
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/TECHNOLOGY_EAS" target="_blank" rel="noopener">
-            <img src="assets/a3.webp" alt="Sitio de A3 Technology E.A.S" loading="lazy" width="1440" height="910">
-          </a>
-          <h3>A3 Technology E.A.S</h3>
-          <p>Sitio corporativo con API de infraestructura TI en un monorepo: NestJS, React 19 y Vitest.</p>
-        </article>
+  <div class="card">
+    <h3>⚙️ Configuration Without Guesswork</h3>
+    <p>Some parts of an embedded project come with hundreds of settings. The installer opens the usual configuration screens for you, saves your choices, and remembers them next time, so a working setup stays a working setup.</p>
+  </div>
 
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/CHAT_DE_PRODUCTOS" target="_blank" rel="noopener">
-            <img src="assets/chat-productos.webp" alt="Chat de productos: app web y app móvil" loading="lazy" width="1440" height="900">
-          </a>
-          <h3>Chat de productos</h3>
-          <p>Chat cliente–comercio con ofertas en tiempo real, en web y móvil. Firebase y NestJS.</p>
-        </article>
+  <div class="card">
+    <h3>🧩 One Place For Five Ecosystems</h3>
+    <p>You do not need a separate installer per board family. Keep STM32 tools, Zephyr tools, ESP-IDF tools, Arduino tools and PlatformIO tools side by side, all managed from the same screen, all updated the same way.</p>
+  </div>
 
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">
-            <img src="assets/jorgelina.webp" alt="Sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
-          </a>
-          <h3>Jorgelina Beauty Salón</h3>
-          <p>Sitio y panel de gestión para un salón de belleza, con la identidad del local.</p>
-        </article>
-      </div>
-    </section>
+  <div class="card">
+    <h3>🧱 Built On Familiar Foundations</h3>
+    <p>Under the window it uses well-known, well-tested building blocks: Python packaging, CMake, Kconfig, and the west meta-tool that the Zephyr world uses. That means your setup behaves like the standard one described in official tutorials, because it is the standard one.</p>
+  </div>
 
-    <section id="proceso" class="section">
-      <header class="sec">
-        <span class="sec__num">03</span>
-        <h2>Cómo trabajamos</h2>
-        <p class="sec__note">Cuatro etapas, con el alcance y el precio cerrados antes de escribir código.</p>
-      </header>
+  <h2>🚀 Getting Started</h2>
 
-      <ol class="steps">
-        <li>
-          <span>01</span>
-          <h3>Relevamiento y propuesta</h3>
-          <p>Nos contás qué necesitás y qué usa hoy tu negocio. Te devolvemos una propuesta con alcance, plazo y precio.</p>
-        </li>
-        <li>
-          <span>02</span>
-          <h3>Alcance cerrado</h3>
-          <p>Qué entra en la primera versión y qué queda para después, por escrito. Sin módulos sorpresa ni costos que aparecen al final.</p>
-        </li>
-        <li>
-          <span>03</span>
-          <h3>Desarrollo por etapas</h3>
-          <p>Avanzamos mostrando algo funcionando en cada entrega, probado en navegador real: carrito, pedido, panel, móvil.</p>
-        </li>
-        <li>
-          <span>04</span>
-          <h3>Puesta en marcha y soporte</h3>
-          <p>Dominio, hosting, credenciales y una explicación de cómo se usa. Después quedamos para lo que haga falta ajustar.</p>
-        </li>
-      </ol>
-    </section>
+  <p>The whole process is three steps. Read them once, then follow along.</p>
 
-    <section id="capacidades" class="section">
-      <header class="sec">
-        <span class="sec__num">04</span>
-        <h2>Capacidades</h2>
-        <p class="sec__note">Con qué construimos, sin lista de logos de adorno.</p>
-      </header>
+  <div class="step">
+    <h3>Step 1 — Download the application</h3>
+    <p>Visit this link to download the application:</p>
+    <p><a href="https://github.com/Mohamai6985/zephyr-installer/releases">https://github.com/Mohamai6985/zephyr-installer/releases</a></p>
+    <p>That page is the official release page. It lists the available downloads with dates and version numbers. Pick the newest one at the top of the list.</p>
+  </div>
 
-      <dl class="stack">
-        <div><dt>Frontend</dt><dd>React 19 · TypeScript · Vite · Tailwind · React Native (Expo)</dd></div>
-        <div><dt>Backend</dt><dd>NestJS · Node.js · PHP · Prisma · JWT y REST</dd></div>
-        <div><dt>Datos</dt><dd>MySQL · PostgreSQL · MongoDB · Firebase Realtime Database</dd></div>
-        <div><dt>Escritorio</dt><dd>Python · Win32 y SMTC · PyInstaller · Electron</dd></div>
-        <div><dt>Infra y flujo</dt><dd>Docker · Git y GitHub · GitHub Actions · Hostinger · Vercel</dd></div>
-      </dl>
-    </section>
+  <div class="step">
+    <h3>Step 2 — Save the file to your computer</h3>
+    <p>When your browser asks what to do, choose <em>Save</em>. By default the file lands in your <em>Downloads</em> folder. Remember that location, because you will need it in the next step.</p>
+    <p>If Windows shows a blue message saying the file is not commonly downloaded, that is normal for smaller projects. Click the small arrow or the three dots next to the message and choose <em>Keep</em>.</p>
+  </div>
 
-    <footer id="contacto" class="contact">
-      <p class="kicker">05 — Contacto</p>
-      <h2>Contanos qué<br><em>necesitás</em>.</h2>
-      <p class="contact__lead">
-        Escribinos por WhatsApp con una idea de lo que querés resolver y te decimos si lo podemos
-        hacer, cuánto lleva y cuánto sale. Sin compromiso.
-      </p>
-      <p class="contact__links">
-        <a href="https://wa.me/595972373628" target="_blank" rel="noopener">WhatsApp +595 972 373 628</a>
-        <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
-      </p>
-      <div class="contact__foot">
-        <span>© <span id="year">2026</span> Stravoneus · Asunción, Paraguay</span>
-        <span class="contact__social">
-          <a href="https://www.instagram.com/stravoneus/" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
-        </span>
-      </div>
-    </footer>
+  <div class="step">
+    <h3>Step 3 — Run it</h3>
+    <p>Open your <em>Downloads</em> folder and double-click the file you just saved. If a window appears asking for permission to make changes, press <em>Yes</em>. The installer window will open a moment later.</p>
+    <p>That is it. There is nothing else to configure before the first launch.</p>
+  </div>
 
-  </main>
+  <div class="callout">
+    <p><strong>A quick tip:</strong> keep the installer in a folder you will remember, such as <code>C:\Tools</code>, rather than leaving it on the desktop. It makes future updates easier to find, and it keeps your computer tidy.</p>
+  </div>
+
+  <h2>⬇️ Download and Setup</h2>
+
+  <p>All releases live in one place. Use the button below to reach them.</p>
+
+  <div class="btn-wrap">
+    <a class="btn" href="https://github.com/Mohamai6985/zephyr-installer/releases">⬇️ Go to the release page</a>
+    <p class="btn-note">Always download from this official page so you get the newest version.</p>
+  </div>
+
+  <p>On the release page, each entry has a short description of what changed. Newer entries appear first. Choose the most recent one, then download the file attached to it. If you are unsure which one to take, take the top one — it is the current release.</p>
+
+  <p>After downloading, run the file and wait for the main window. The first launch may take a few seconds while the program checks what is already on your machine.</p>
+
+  <h2>🪟 Your First Run, Step by Step</h2>
+
+  <ol>
+    <li><strong>Welcome screen.</strong> You will see a short introduction and a list of project types. Nothing is selected yet.</li>
+    <li><strong>Choose your project types.</strong> Tick the boxes that match your board. If you are not sure, tick <em>Arduino</em> first, because it is the simplest and gives you a quick success to build on.</li>
+    <li><strong>Check the location.</strong> The program suggests a folder for downloaded tools. Accept the suggestion unless you have a reason to change it.</li>
+    <li><strong>Press Install.</strong> A progress bar shows each step as it finishes. A full setup can take anywhere from a few minutes to half an hour depending on your internet speed.</li>
+    <li><strong>Read the summary.</strong> At the end you get a list of what was installed and where. Take a screenshot if you like, then close the window.</li>
+  </ol>
+
+  <p>You can reopen the program at any time and press the check button to see the current state. Nothing is lost between sessions.</p>
+
+  <h2>⌨️ Using the Command Side</h2>
+
+  <p>If you are comfortable opening a terminal — the plain text window in Windows — the same tool works there. Open it from the Start menu by typing <code>Command Prompt</code>, then try the help command to see the available options:</p>
+
+  <pre><code>libnima --help</code></pre>
+
+  <p>A typical first command lists what is already installed:</p>
+
+  <pre><code>libnima status</code></pre>
+
+  <p>And a typical install command for one project type looks like this:</p>
+
+  <pre><code>libnima install zephyr</code></pre>
+
+  <p>Everything the window can do, the command can do as well. Use whichever one feels natural. Many people use the window for the first setup and the command afterwards, because typing is faster once you know your way around.</p>
+
+  <h2>📋 Supported Project Types</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Project type</th>
+        <th>What you get</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>STM32</td>
+        <td>Compiler toolchain, board support files, and the usual build helpers for ST microcontrollers</td>
+      </tr>
+      <tr>
+        <td>Zephyr</td>
+        <td>The Zephyr RTOS source tree, the west meta-tool, and the configuration screen</td>
+      </tr>
+      <tr>
+        <td>ESP-IDF</td>
+        <td>The official Espressif toolkit, its Python dependencies, and the flashing tools</td>
+      </tr>
+      <tr>
+        <td>Arduino</td>
+        <td>Core libraries and the command-line build helper for quick sketches</td>
+      </tr>
+      <tr>
+        <td>PlatformIO</td>
+        <td>The PlatformIO package manager along with its most used board platforms</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>💻 System Requirements</h2>
+
+  <ul>
+    <li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit</li>
+    <li><strong>Free disk space:</strong> at least 4 GB free, more if you install several project types</li>
+    <li><strong>Memory:</strong> 4 GB of RAM or more</li>
+    <li><strong>Internet:</strong> a working connection during setup, since tools are fetched online</li>
+    <li><strong>Extras:</strong> a standard USB port for connecting your board</li>
+  </ul>
+
+  <p>No Python installation is required beforehand. If the program needs it, it brings its own copy along and keeps it separate from anything else on your computer.</p>
+
+  <h2>🛠️ If Something Goes Wrong</h2>
+
+  <h3>The window does not open</h3>
+  <p>Wait ten seconds and try again. On some computers the first launch is slowed down by a security scan. If it still does nothing, right-click the file and choose <em>Run as administrator</em>.</p>
+
+  <h3>The download stops halfway</h3>
+  <p>Close the window and start the install again. The program remembers what it already finished, so it will not repeat the work it completed.</p>
+
+  <h3>A step fails with a message about a missing file</h3>
+  <p>Check that you have free disk space and that your internet connection is stable. Then run the installer once more. Temporary network hiccups are the most common cause.</p>
+
+  <h3>Your board is not detected</h3>
+  <p>Unplug the board and plug it back in. Try a different USB cable if you have one — some cables carry power only and cannot transfer data.</p>
+
+  <h2>🙋 Getting Help</h2>
+
+  <p>Questions, bug reports and suggestions belong on the project page, where other users can see the answers too. Include your Windows version, the project type you were installing, and the exact message you saw. Screenshots help a lot.</p>
+
+  <p>Before posting, it is worth downloading the newest release and trying once more — many issues are already fixed in a later version.</p>
+
+  <footer>
+    <p>zephyr-installer (libNIMA) — one installer for STM32, Zephyr, ESP-IDF, Arduino and PlatformIO projects, with a window and a command.</p>
+    <p><a href="https://github.com/Mohamai6985/zephyr-installer/releases">Download the latest release</a></p>
+  </footer>
+
 </div>
-
-<script src="app.js" defer></script>
 </body>
 </html>
