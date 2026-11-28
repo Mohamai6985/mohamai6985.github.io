@@ -32,5 +32,6 @@ Después, en el repo: Settings → Pages → Source: *Deploy from a branch* → 
 
 - Un proyecto de la grilla: bloque `<article class="card" data-cat="...">` en `index.html`.
   `data-cat` acepta `web`, `tienda`, `api`, `desktop`, `juego` (uno o varios, separados por espacio).
+  Si agregás una categoría nueva, sumá su chip en el bloque `.filters`.
 - Un destacado: bloque `<article class="feature">`; con `feature--flip` la imagen pasa a la derecha.
 - Colores y tipografía: tokens al principio de `styles.css`.

@@ -71,12 +71,36 @@
     <div class="wrap">
       <div class="section__head">
         <p class="eyebrow">Trabajo seleccionado</p>
-        <h2>Tres proyectos que muestran cómo trabajo</h2>
+        <h2>Proyectos que muestran cómo trabajo</h2>
       </div>
 
       <article class="feature">
         <div class="feature__media">
-          <img src="assets/alto-home.png" alt="Portada de la tienda Alto Repuestos con el catálogo de repuestos" loading="lazy" width="1440" height="900">
+          <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies con la campaña de Navidad" loading="lazy" width="1440" height="900">
+        </div>
+        <div class="feature__body">
+          <p class="tag">Tienda online · En producción</p>
+          <h3>Estrellita Babies</h3>
+          <p>
+            Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas:
+            catálogo por categoría, talle y marca, búsqueda, favoritos, carrito y compra como
+            invitado. Checkout con envío por departamento, pago por transferencia con subida del
+            comprobante y seguimiento del pedido; panel propio para cargar prendas, fotos y
+            estados. Corre en Hostinger con NestJS, Prisma y MySQL.
+          </p>
+          <ul class="chips">
+            <li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li>
+          </ul>
+          <div class="feature__links">
+            <a class="link" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
+          </div>
+          <p class="note">Código privado · demo del panel a pedido</p>
+        </div>
+      </article>
+
+      <article class="feature feature--flip">
+        <div class="feature__media">
+          <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos con el catálogo de repuestos" loading="lazy" width="1440" height="900">
         </div>
         <div class="feature__body">
           <p class="tag">Tienda online · Cliente real</p>
@@ -95,7 +119,7 @@
         </div>
       </article>
 
-      <article class="feature feature--flip">
+      <article class="feature">
         <div class="feature__media feature__media--contain">
           <img src="assets/astra.png" alt="Captura del widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
         </div>
@@ -118,7 +142,7 @@
         </div>
       </article>
 
-      <article class="feature">
+      <article class="feature feature--flip">
         <div class="feature__media feature__media--cover" aria-hidden="true">
           <div class="cover cover--portal">
             <span class="cover__mono">/procedimientos</span>
@@ -157,34 +181,11 @@
         <div class="filters" role="group" aria-label="Filtrar proyectos">
           <button class="chip is-on" data-filter="all" aria-pressed="true">Todos</button>
           <button class="chip" data-filter="web" aria-pressed="false">Web</button>
-          <button class="chip" data-filter="tienda" aria-pressed="false">Tiendas</button>
           <button class="chip" data-filter="api" aria-pressed="false">APIs</button>
-          <button class="chip" data-filter="desktop" aria-pressed="false">Escritorio</button>
-          <button class="chip" data-filter="juego" aria-pressed="false">Juegos</button>
         </div>
       </div>
 
       <div class="grid" id="grid">
-
-        <article class="card" data-cat="tienda">
-          <div class="card__cover"><span>EB</span></div>
-          <div class="card__body">
-            <h3>Estrellita Babies</h3>
-            <p>Tienda de ropa infantil con catálogo, carrito y checkout, más panel de administración para productos y pedidos.</p>
-            <ul class="chips"><li>NestJS</li><li>Prisma</li><li>React</li></ul>
-            <p class="card__meta">Cliente · repositorio privado</p>
-          </div>
-        </article>
-
-        <article class="card" data-cat="api web">
-          <div class="card__cover"><span>EB2</span></div>
-          <div class="card__body">
-            <h3>Estrellita Babies v2 — API</h3>
-            <p>Reescritura de la API en PHP puro para hosting compartido: mismos endpoints y misma base, sin depender de un servidor Node.</p>
-            <ul class="chips"><li>PHP</li><li>MySQL</li><li>REST</li></ul>
-            <p class="card__meta">Cliente · repositorio privado</p>
-          </div>
-        </article>
 
         <article class="card" data-cat="web">
           <div class="card__cover"><span>EAS</span></div>
@@ -206,47 +207,6 @@
           </div>
         </article>
 
-        <article class="card" data-cat="api">
-          <div class="card__cover"><span>PKX</span></div>
-          <div class="card__body">
-            <h3>Pokédex API</h3>
-            <p>API REST con CRUD completo, validación de DTOs y arquitectura modular, lista para levantar con Docker Compose.</p>
-            <ul class="chips"><li>NestJS</li><li>MongoDB</li><li>Docker</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/POKEDEX" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="api">
-          <div class="card__cover"><span>CAR</span></div>
-          <div class="card__body">
-            <h3>Car Dealership API</h3>
-            <p>Gestión de concesionaria: CRUD de marcas y vehículos con seed de datos, DTOs validados y manejo de errores por status code.</p>
-            <ul class="chips"><li>NestJS</li><li>TypeScript</li><li>REST</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/CAR-DEALERSHIP" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="juego">
-          <div class="card__cover"><span>AS</span></div>
-          <div class="card__body">
-            <h3>Among Shadows</h3>
-            <p>Videojuego narrativo 2D en pixel art sobre el miedo y la ansiedad: exploración, plataformas y puzles ambientales.</p>
-            <ul class="chips"><li>Next.js</li><li>TypeScript</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/AMONG-SHADOWS" target="_blank" rel="noopener">Ver repositorio</a>
-            <p class="card__meta">En desarrollo</p>
-          </div>
-        </article>
-
-        <article class="card" data-cat="web juego">
-          <div class="card__cover"><span>AD</span></div>
-          <div class="card__body">
-            <h3>Adentro 2D</h3>
-            <p>Juego de plataformas y exploración en Godot 4: niveles, diálogos y una historia que se arma mientras se juega.</p>
-            <ul class="chips"><li>Godot 4</li><li>GDScript</li></ul>
-            <p class="card__meta">En el taller</p>
-          </div>
-        </article>
-
         <article class="card" data-cat="web">
           <div class="card__cover"><span>JB</span></div>
           <div class="card__body">
@@ -254,16 +214,6 @@
             <p>Sitio y panel de gestión para un salón de belleza: backend y frontend separados, con la identidad del local.</p>
             <ul class="chips"><li>React</li><li>NestJS</li></ul>
             <a class="link" href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="web">
-          <div class="card__cover"><span>FA</span></div>
-          <div class="card__body">
-            <h3>Flores Amarillas</h3>
-            <p>Página interactiva con tarjetas que esconden mensajes, girasol dibujado en SVG, música y pétalos animados.</p>
-            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <a class="link" href="https://github.com/eduardofleitass/FLORESAMARILLAS" target="_blank" rel="noopener">Ver repositorio</a>
           </div>
         </article>
 
